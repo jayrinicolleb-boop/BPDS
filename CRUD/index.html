@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>CRUD de usuarios</title>
+	<style>
+		body { font-family: Arial, sans-serif; margin: 2rem; background: #f4f6f8; color: #222; }
+		main { max-width: 760px; margin: auto; background: #fff; padding: 2rem; border-radius: 10px; box-shadow: 0 2px 8px #0002; }
+		form { display: grid; gap: .8rem; margin-bottom: 1.5rem; }
+		input, button { padding: .7rem; border: 1px solid #ccd; border-radius: 5px; }
+		button { cursor: pointer; background: #2563eb; color: white; border: 0; }
+		table { width: 100%; border-collapse: collapse; }
+		th, td { padding: .7rem; border-bottom: 1px solid #ddd; text-align: left; }
+		.delete { background: #dc2626; }
+	</style>
+</head>
+<body>
+	<main>
+		<h1>Gestión de usuarios</h1>
+		<form id="userForm">
+			<input id="name" type="text" placeholder="Nombre" required>
+			<input id="email" type="email" placeholder="Correo electrónico" required>
+			<button type="submit">Agregar usuario</button>
+		</form>
+		<table>
+			<thead><tr><th>Nombre</th><th>Correo</th><th>Acciones</th></tr></thead>
+			<tbody id="userList"></tbody>
+		</table>
+	</main>
+	<script>
+		const form = document.querySelector('#userForm');
+		const list = document.querySelector('#userList');
+
+		form.addEventListener('submit', (event) => {
+			event.preventDefault();
+			const row = document.createElement('tr');
+			row.innerHTML = `<td>${name.value}</td><td>${email.value}</td><td><button class="delete">Eliminar</button></td>`;
+			row.querySelector('.delete').onclick = () => row.remove();
+			list.appendChild(row);
+			form.reset();
+		});
+	</script>
+</body>
+</html>
