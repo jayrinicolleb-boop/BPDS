@@ -34,7 +34,11 @@ La estructura puede variar conforme avance el desarrollo. Organiza el código fu
 2. Realiza los cambios y añade pruebas cuando sea necesario.
 3. Envía un *pull request* describiendo la modificación.
 
-## Licencia
+#Licencia 
+Versión de licencia editada combinando FEATURE-CAMBIOS y PROD.
+Este proyecto no tiene una licencia definida actualmente.
+##att: Jayri Barreto 
+hola como estas bien me alegro 
+Cambio de prueba en la rama feature-cambios.
 
-Versión de licencia editada desde PROD.
-cambio directo hecho en la rama prod.
+
