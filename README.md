@@ -34,7 +34,7 @@ La estructura puede variar conforme avance el desarrollo. Organiza el código fu
 2. Realiza los cambios y añade pruebas cuando sea necesario.
 3. Envía un *pull request* describiendo la modificación.
 
-## Licencia
+Versión de licencia editada desde FEATURE-CAMBIOS.
 
 Este proyecto no tiene una licencia definida actualmente.
 ##att: Jayri Barreto 
