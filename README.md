@@ -1,39 +1,36 @@
-# BPDS
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Descripción
+## Getting Started
 
-BPDS es un proyecto en desarrollo. Este repositorio contiene los archivos y recursos necesarios para su implementación y evolución.
+First, run the development server:
 
-## Requisitos
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-- Git
-- El entorno de ejecución y las dependencias específicas definidas por el proyecto
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## Instalación
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-1. Clona el repositorio:
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-	```bash
-	git clone <URL_DEL_REPOSITORIO>
-	cd BPDS
-	```
+## Learn More
 
-2. Instala las dependencias según la tecnología utilizada en el proyecto.
+To learn more about Next.js, take a look at the following resources:
 
-## Uso
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-Ejecuta el proyecto con el comando correspondiente a su entorno de desarrollo. Consulta la documentación y los archivos de configuración para obtener instrucciones específicas.
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Estructura del proyecto
+## Deploy on Vercel
 
-La estructura puede variar conforme avance el desarrollo. Organiza el código fuente, las pruebas y la documentación en sus directorios correspondientes.
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-## Contribuciones
-
-1. Crea una rama para tu cambio.
-2. Realiza los cambios y añade pruebas cuando sea necesario.
-3. Envía un *pull request* describiendo la modificación.
-
-## Licencia
-
-Este proyecto no tiene una licencia definida actualmente.
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
